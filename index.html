@@ -9,9 +9,9 @@
 <link rel="icon" href="https://otaviomorato.github.io/tremeditorial/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400&family=Outfit:wght@200;300;400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--yellow:#ffff00;--orange:#ffb852;--blue:#0d75ff;--ink:#06004f;--text:var(--ink);--soft:#494579;--line:#bfc9ef;--paper:#fffef6}
+:root{color-scheme:light;--plum:#24121c;--ochre:#684924;--ink:#0f0a52;--orange:#ff862b;--text:var(--plum);--soft:var(--ochre);--line:#d6c5b3;--paper:#fffaf2}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--paper);color:var(--text);font:300 16px/1.65 Outfit,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{color:var(--ink);font-weight:300;line-height:1.15;margin:0 0 .6em}
@@ -26,11 +26,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 <svg width="0" height="0" aria-hidden="true" style="position:absolute">
   <defs>
     <filter id="trem-ink" color-interpolation-filters="sRGB">
-      <feColorMatrix values="0 0 0 0 .02353  0 0 0 0 0  0 0 0 0 .3098  0 0 0 1 0"/>
+      <feColorMatrix values="0 0 0 0 .05882  0 0 0 0 .03922  0 0 0 0 .32157  0 0 0 1 0"/>
     </filter>
-    <filter id="trem-duotone" color-interpolation-filters="sRGB">
-      <feColorMatrix values="0 1.18 0 0 -.18  0 1.22 0 0 -.22  0 -.38 0 0 .38  0 0 0 1 0"/>
-    </filter>
+
   </defs>
 </svg>
 
@@ -40,7 +38,7 @@ header{padding:34px 0 10px}
 .logo img{filter:url(#trem-ink);display:block;width:100%;height:auto}
 nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;align-items:center}
 nav a{text-decoration:none;text-transform:uppercase;font-weight:400;font-size:15px;color:var(--ink);padding:10px 0;display:inline-block}
-nav a:hover,nav a[aria-current=page]{background:linear-gradient(transparent 22%,var(--yellow) 22% 80%,transparent 80%)}
+nav a:hover,nav a[aria-current=page]{background:linear-gradient(transparent 22%,var(--orange) 22% 80%,transparent 80%)}
 .ig{display:inline-grid;place-items:center;width:44px;height:44px;color:var(--ink)}
 @media(max-width:700px){nav ul{justify-content:center}nav a{font-size:14px}}
 </style>
@@ -52,7 +50,7 @@ nav a:hover,nav a[aria-current=page]{background:linear-gradient(transparent 22%,
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#trem-novo">Trem novo</a></li>
       <li><a href="#loja">Loja</a></li>
-      <li><a href="#originais">Originais</a></li>
+
       <li><a href="#contato">Contato</a></li>
       <li><a class="ig" href="https://www.instagram.com/tremeditorial" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
     </ul></nav>
@@ -67,21 +65,22 @@ nav a:hover,nav a[aria-current=page]{background:linear-gradient(transparent 22%,
 .frame{margin-top:26px;position:relative}
 .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
 .slides::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:34px;align-items:center;padding:34px 70px 48px;color:var(--ink);min-height:330px}
-.slide img{filter:url(#trem-duotone);background:var(--ink);width:100%;max-width:260px;justify-self:end;display:block;box-shadow:0 10px 30px rgba(6,0,79,.14)}
-.slide small{display:block;font-size:13px;font-weight:400;line-height:1.3;margin-bottom:12px;opacity:.85}
-.slide h2{color:inherit;font-weight:600;font-size:clamp(28px,3.8vw,42px);line-height:1.05;letter-spacing:-.8px;margin:0 0 10px}
-.slide h3{color:inherit;font-weight:300;font-size:clamp(17px,2vw,21px);line-height:1.3;margin:0 0 14px}
-.slide p{margin:0;font-weight:300;font-size:15px;line-height:1.5;max-width:30em;opacity:.9}
-.slide .n{display:none}
-.slide{position:relative}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;place-items:center;padding:48px 68px 56px;text-align:center;color:var(--paper);min-height:330px;font-family:Comfortaa,Outfit,sans-serif;font-weight:400}
+.slide>div{max-width:680px;min-width:0}
+.slide :is(small,h2,h3,p){font-family:inherit;font-weight:inherit;color:inherit}
+.slide small{display:block;font-size:13px;line-height:1.45;margin-bottom:18px}
+.slide h2{font-size:clamp(29px,4vw,48px);line-height:1.16;letter-spacing:-.04em;margin:0 0 12px}
+.slide h3{font-size:clamp(16px,2vw,21px);line-height:1.4;margin:0 0 18px}
+.slide p{font-size:15px;line-height:1.65;max-width:58ch;margin:0 auto}
+.frame{--controls:var(--plum)}
+
 .arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;background:none;color:var(--controls,var(--ink));font:200 34px/1 Outfit,sans-serif;cursor:pointer;z-index:2}
 .arrow.prev{left:12px}.arrow.next{right:12px}
 .dots{position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:center;gap:4px;z-index:2}
 .dots button{width:18px;height:18px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
 .dots button::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--controls,var(--ink));opacity:.4}
 .dots button[aria-current=true]::after{background:var(--controls,var(--ink));opacity:1}
-@media(max-width:700px){.slide{grid-template-columns:1fr;padding:30px 40px 54px;text-align:left}.slide img{justify-self:start;max-width:170px}.slide .n{font-size:44px}}
+@media(max-width:700px){.slide{padding:36px 40px 52px;overflow-wrap:anywhere}.slide p{font-size:14px}}
 .sec{padding:56px 0 20px}
 .sec h2.t{text-align:center;font-size:30px;margin-bottom:34px}
 .books{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
@@ -96,27 +95,27 @@ nav a:hover,nav a[aria-current=page]{background:linear-gradient(transparent 22%,
 .book small{color:var(--soft);font-size:13px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
 .col{display:block;text-decoration:none;border:1px solid var(--line);padding:22px 20px;transition:border-color .2s}
-.col:hover{border-color:var(--blue);background:var(--yellow)}
+.col:hover{border-color:var(--ochre);background:var(--orange)}
 .col h3{font-size:20px;margin-bottom:6px}
 .col p{margin:0;font-size:15px}
 </style>
 <div class="wrap">
   <div class="frame">
     <div class="slides" id="slides" tabindex="0" aria-label="Destaques">
-      <div class="slide" style="background:var(--yellow)">
-        <img src="https://otaviomorato.github.io/tremeditorial/logo.png" alt="Logotipo da Trem Editorial">
+      <div class="slide" style="background:var(--orange);color:var(--plum)">
+
         <div><small>Editora independente</small><h2>Trem Editorial</h2><h3>Ensaio, pesquisa e pensamento crítico</h3><p>“Trem”, em Minas, é palavra para quase tudo: coisa, ideia, assunto. Publicamos livros que ajudam a dar nome ao que está acontecendo.</p></div>
-        <span class="n">1</span>
+
       </div>
-      <div class="slide" style="background:var(--orange)">
-        <img src="https://otaviomorato.github.io/tremeditorial/logo.png" alt="">
+      <div class="slide" style="background:var(--ochre)">
+
         <div><small>Coleção Acesso Aberto</small><h2>Ler sem pagar</h2><h3>Livros digitais gratuitos, edição impressa sob demanda</h3><p>Parte do catálogo sai em acesso aberto: o livro chega por e-mail, e quem quiser pode ter o volume impresso na estante.</p></div>
-        <span class="n">2</span>
+
       </div>
-      <div class="slide" style="background:var(--ink);color:var(--yellow)">
-        <img src="https://otaviomorato.github.io/tremeditorial/logo.png" alt="">
+      <div class="slide" style="background:var(--ink)">
+
         <div><small>Chamada permanente</small><h2>Envie seu original</h2><h3>Ensaios, pesquisas e traduções</h3><p>Recebemos propostas de livros em humanidades, direito e estudos de tecnologia e sociedade.</p></div>
-        <span class="n">3</span>
+
       </div>
     </div>
     <button class="arrow prev" id="prev" aria-label="Destaque anterior">‹</button>
@@ -158,7 +157,7 @@ nav a:hover,nav a[aria-current=page]{background:linear-gradient(transparent 22%,
     <h3>Linha editorial</h3>
     <p>Publicamos livros de ensaio e de pesquisa nas humanidades, no direito e nos estudos sobre tecnologia e sociedade, além de traduções e obras coletivas. Interessam textos rigorosos, escritos para serem lidos também fora do círculo de especialistas.</p>
     <h3>Envio de originais</h3>
-    <p>Recebemos originais em fluxo contínuo, pela página <a href="#originais">Originais</a>. Respondemos a todos os envios. Não cobramos taxa de avaliação nem de publicação dos autores.</p>
+    <p>Recebemos originais em fluxo contínuo, pela página <a href="#contato">Contato</a>. Respondemos a todos os envios. Não cobramos taxa de avaliação nem de publicação dos autores.</p>
     <h3>Avaliação</h3>
     <p>A editora faz uma primeira leitura para ver se o texto se encaixa na linha editorial. Os originais acadêmicos aprovados nessa etapa seguem para avaliação por pares, em sistema duplo-cego, com ao menos dois pareceristas externos de reconhecida competência na área. O conselho editorial decide com base nos pareceres e pode pedir ajustes antes de aprovar.</p>
     <h3>Conselho editorial</h3>
@@ -179,7 +178,7 @@ nav a:hover,nav a[aria-current=page]{background:linear-gradient(transparent 22%,
 .pol{margin-top:34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
 .pol summary{cursor:pointer;font-size:20px;font-weight:500;color:var(--ink);list-style:none}
 .pol summary::-webkit-details-marker{display:none}
-.pol summary:hover{background:var(--yellow)}
+.pol summary:hover{background:var(--orange)}
 .pol summary::after{content:" ▸";transition:.2s}
 .pol[open] summary::after{content:" ▾"}
 .pol h3{font-size:16px;font-weight:500;margin:22px 0 6px}
@@ -195,12 +194,12 @@ nav a:hover,nav a[aria-current=page]{background:linear-gradient(transparent 22%,
   <p class="note">Catálogo de brincadeira, até a entrada dos livros de verdade.</p>
 </div>
 <style>
-.nl{text-align:center;background:var(--yellow);padding:28px 24px;margin:24px auto 40px}
+.nl{text-align:center;background:var(--orange);padding:28px 24px;margin:24px auto 40px}
 .nl input{background:var(--paper);color:var(--ink)}
 .nl button:hover{background:var(--orange);color:var(--ink)}
 .nl form{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
 .nl input{font:300 16px Outfit,sans-serif;padding:12px 16px;border:1px solid var(--ink);min-height:46px;width:min(100%,340px);border-radius:0}
-.nl button{font:500 15px Outfit,sans-serif;text-transform:uppercase;padding:12px 26px;border:0;background:var(--ink);color:var(--yellow);min-height:46px;cursor:pointer}
+.nl button{font:500 15px Outfit,sans-serif;text-transform:uppercase;padding:12px 26px;border:0;background:var(--ink);color:var(--orange);min-height:46px;cursor:pointer}
 .nl .msg{min-height:1.6em;margin-top:14px;color:var(--ink)}
 </style>
 <div class="text nl">
@@ -223,26 +222,6 @@ nav a:hover,nav a[aria-current=page]{background:linear-gradient(transparent 22%,
 </div>
 </section>
 
-
-<!-- ORIGINAIS -->
-<section id="originais" class="page" hidden>
-<style>
-.steps{list-style:none;padding:0;margin:26px 0;display:grid;gap:18px}
-.steps li{display:grid;grid-template-columns:46px 1fr;gap:16px;align-items:start}
-.steps span{font:200 40px/1 Outfit,sans-serif;color:var(--ink)}
-</style>
-<div class="text">
-  <h1>Envie seu original</h1>
-  <p>Recebemos propostas de livros de ensaio, pesquisa acadêmica adaptada para livro e traduções nas áreas da nossa linha editorial.</p>
-  <ol class="steps">
-    <li><span>1</span><div><b>Prepare a proposta.</b> Título, resumo de até uma página, sumário, minibiografia e uma amostra de um ou dois capítulos.</div></li>
-    <li><span>2</span><div><b>Envie por e-mail.</b> Arquivos em PDF para <b>originais@tremeditorial.com.br</b>.</div></li>
-    <li><span>3</span><div><b>Avaliação.</b> A proposta passa pela equipe editorial e, se seguir adiante, por pareceristas. Respondemos a todas.</div></li>
-  </ol>
-  <p class="note">Endereço de e-mail e prazos a confirmar.</p>
-</div>
-</section>
-
 <!-- CONTATO -->
 <section id="contato" class="page" hidden>
 <div class="text" style="text-align:center">
@@ -250,6 +229,23 @@ nav a:hover,nav a[aria-current=page]{background:linear-gradient(transparent 22%,
   <p>Imprensa, livrarias, parcerias e dúvidas<br><b>contato@tremeditorial.com.br</b></p>
   <p>Instagram <a href="https://www.instagram.com/tremeditorial"><b>@tremeditorial</b></a></p>
   <p class="note">Endereços a criar com o domínio.</p>
+</div>
+<style>
+.submissions{border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.submissions h2{text-align:center}
+.steps{list-style:none;padding:0;margin:26px 0;display:grid;gap:18px}
+.steps li{display:grid;grid-template-columns:46px 1fr;gap:16px;align-items:start}
+.steps span{font:200 40px/1 Outfit,sans-serif;color:var(--ink)}
+</style>
+<div class="text submissions">
+  <h2>Envie seu original</h2>
+  <p>Recebemos propostas de livros de ensaio, pesquisa acadêmica adaptada para livro e traduções nas áreas da nossa linha editorial.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Prepare a proposta.</b> Título, resumo de até uma página, sumário, minibiografia e uma amostra de um ou dois capítulos.</div></li>
+    <li><span>2</span><div><b>Envie por e-mail.</b> Arquivos em PDF para <b>originais@tremeditorial.com.br</b>.</div></li>
+    <li><span>3</span><div><b>Avaliação.</b> A proposta passa pela equipe editorial e, se seguir adiante, por pareceristas. Respondemos a todas.</div></li>
+  </ol>
+  <p class="note">Endereço de e-mail e prazos a confirmar.</p>
 </div>
 </section>
 
@@ -271,10 +267,10 @@ footer .icons a{width:44px;height:44px;display:grid;place-items:center;color:var
 <script>
 {
   const books=[
-    {t:"Visualizou e não respondeu",s:"ensaios sobre a arte de sumir sem avisar",a:"Yasmine Avila",tag:"Paradeiro incerto",c:"#ffff00",ink:"#06004f",band:"#0d75ff",col:"Coleção Ensaios"},
-    {t:"Só mais uma coisa",s:"volume 1 de 47",a:"Thiago Lima",tag:"Ainda falando",c:"#06004f",ink:"#ffff00",band:"#ffb852",col:"Coleção Ensaios"},
-    {t:"Isso tem agrotóxico?",s:"e outras perguntas feitas ao garçom",a:"Ghiulia Cabral",tag:"100% orgânico",c:"#ffb852",ink:"#06004f",band:"#ffff00",col:"Coleção Ensaios"},
-    {t:"Seu celular está ouvindo esta conversa",s:"manual de pânico algorítmico para o almoço de domingo",a:"Otávio Morato",fs:22,tag:"Modo avião",c:"#0d75ff",ink:"#fff",band:"#06004f",col:"Coleção Tecnologia e Sociedade"}
+    {t:"Visualizou e não respondeu",s:"ensaios sobre a arte de sumir sem avisar",a:"Yasmine Avila",tag:"Paradeiro incerto",c:"#ff862b",ink:"#0f0a52",band:"#24121c",col:"Coleção Ensaios"},
+    {t:"Só mais uma coisa",s:"volume 1 de 47",a:"Thiago Lima",tag:"Ainda falando",c:"#0f0a52",ink:"#ff862b",band:"#684924",col:"Coleção Ensaios"},
+    {t:"Isso tem agrotóxico?",s:"e outras perguntas feitas ao garçom",a:"Ghiulia Cabral",tag:"100% orgânico",c:"#684924",ink:"#fffaf2",band:"#ff862b",col:"Coleção Ensaios"},
+    {t:"Seu celular está ouvindo esta conversa",s:"manual de pânico algorítmico para o almoço de domingo",a:"Otávio Morato",fs:22,tag:"Modo avião",c:"#24121c",ink:"#fff",band:"#0f0a52",col:"Coleção Tecnologia e Sociedade"}
   ];
   const cols=[
     {n:"Ensaios",d:"Textos curtos e de leitura direta sobre questões do presente."},
@@ -294,7 +290,7 @@ footer .icons a{width:44px;height:44px;display:grid;place-items:center;color:var
   const db=[...dots.children];
   let cur=0;
   const go=i=>{cur=(i+slides.length)%slides.length;track.scrollTo({left:slides[cur].offsetLeft-track.offsetLeft,behavior:'smooth'})};
-  const mark=()=>{cur=Math.round(track.scrollLeft/track.clientWidth);track.parentElement.style.setProperty('--controls',cur===2?'var(--yellow)':'var(--ink)');db.forEach((d,j)=>d.setAttribute('aria-current',j===cur))};
+  const mark=()=>{cur=Math.round(track.scrollLeft/track.clientWidth);track.parentElement.style.setProperty('--controls',cur===0?'var(--plum)':'var(--paper)');db.forEach((d,j)=>d.setAttribute('aria-current',j===cur))};
   track.addEventListener('scroll',()=>requestAnimationFrame(mark));mark();
   db.forEach((d,i)=>d.addEventListener('click',()=>go(i)));
   document.getElementById('prev').addEventListener('click',()=>go(cur-1));
@@ -307,7 +303,8 @@ footer .icons a{width:44px;height:44px;display:grid;place-items:center;color:var
   const pages=[...document.querySelectorAll('.page')];
   const links=[...document.querySelectorAll('nav a:not(.ig)')];
   const show=()=>{
-    const id=location.hash==='#lancamentos' ? 'trem-novo' : (location.hash||'#inicio').slice(1);
+    const route=(location.hash||'#inicio').slice(1);
+    const id=route==='originais'?'contato':route==='lancamentos'?'trem-novo':route;
     const target=pages.find(p=>p.id===id)||pages[0];
     pages.forEach(p=>p.hidden=p!==target);
     links.forEach(a=>{if(a.getAttribute('href')==='#'+target.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
