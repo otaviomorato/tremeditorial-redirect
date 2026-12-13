@@ -1,11 +1,317 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trem Editorial</title>
-<link rel="canonical" href="https://otaviomorato.github.io/tremeditorial/index.html">
-<script>location.replace("https://otaviomorato.github.io/tremeditorial/index.html" + location.search + location.hash);</script>
-<meta http-equiv="refresh" content="0;url=https://otaviomorato.github.io/tremeditorial/index.html">
+<meta name="claude:search" content="Site institucional de uma editora independente com destaque em carrossel, lançamentos com títulos bem-humorados, coleções, loja, novidades e envio de originais. Visual limpo em branco, letreiro vermelho arredondado, tipografia geométrica fina e capas em cores chapadas. Lembra sites de pequenas editoras de ensaio e acesso aberto.">
+<meta name="description" content="Trem Editorial: editora independente de ensaios e pensamento crítico, com livros em acesso aberto.">
+<link rel="icon" href="https://otaviomorato.github.io/tremeditorial/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#ee2c2c;--ink:#060606;--text:#595959;--soft:#9a9a9a;--line:#e8e8e8;--tag:#ee2c2c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--text);font:300 16px/1.65 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{color:var(--ink);font-weight:300;line-height:1.15;margin:0 0 .6em}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.note{font-size:13px;color:var(--soft);text-align:center;margin-top:18px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
-<body><a href="https://otaviomorato.github.io/tremeditorial/index.html">Acessar a Trem Editorial</a></body>
+<body>
+
+<style>
+header{padding:34px 0 10px}
+.logo{display:block;width:min(240px,60vw);margin:0 auto 28px}
+.logo img{display:block;width:100%;height:auto}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;align-items:center}
+nav a{text-decoration:none;text-transform:uppercase;font-weight:400;font-size:15px;color:var(--ink);padding:10px 0;display:inline-block}
+nav a:hover,nav a[aria-current=page]{color:var(--red)}
+.ig{display:inline-grid;place-items:center;width:44px;height:44px;color:var(--red)}
+@media(max-width:700px){nav ul{justify-content:center}nav a{font-size:14px}}
+</style>
+<header>
+  <a class="logo" href="#inicio" aria-label="Trem Editorial, início"><img src="https://otaviomorato.github.io/tremeditorial/wordmark.png" alt="trem editorial" width="908" height="352"></a>
+  <div class="wrap">
+    <nav aria-label="Principal"><ul>
+      <li><a href="#inicio">Home</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#lancamentos">Lançamentos</a></li>
+      <li><a href="#loja">Loja</a></li>
+      <li><a href="#trem-novo">Trem novo</a></li>
+      <li><a href="#originais">Originais</a></li>
+      <li><a href="#contato">Contato</a></li>
+      <li><a class="ig" href="https://www.instagram.com/tremeditorial" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="inicio" class="page">
+<style>
+.frame{margin-top:26px;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:34px;align-items:center;padding:34px 70px 48px;color:#fff;min-height:330px}
+.slide img{width:100%;max-width:260px;justify-self:end;display:block;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.slide small{display:block;font-size:13px;font-weight:400;line-height:1.3;margin-bottom:12px;opacity:.85}
+.slide h2{color:inherit;font-weight:600;font-size:clamp(28px,3.8vw,42px);line-height:1.05;letter-spacing:-.8px;margin:0 0 10px}
+.slide h3{color:inherit;font-weight:300;font-size:clamp(17px,2vw,21px);line-height:1.3;margin:0 0 14px}
+.slide p{margin:0;font-weight:300;font-size:15px;line-height:1.5;max-width:30em;opacity:.9}
+.slide .n{display:none}
+.slide{position:relative}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;background:none;color:#fff;font:200 34px/1 Outfit,sans-serif;cursor:pointer;z-index:2}
+.arrow.prev{left:12px}.arrow.next{right:12px}
+.dots{position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:center;gap:4px;z-index:2}
+.dots button{width:18px;height:18px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dots button::after{content:"";width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55)}
+.dots button[aria-current=true]::after{background:#fff}
+@media(max-width:700px){.slide{grid-template-columns:1fr;padding:30px 40px 54px;text-align:left}.slide img{justify-self:start;max-width:170px}.slide .n{font-size:44px}}
+.sec{padding:56px 0 20px}
+.sec h2.t{text-align:center;font-size:30px;margin-bottom:34px}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
+.book{display:block;text-decoration:none;position:relative}
+.cover{aspect-ratio:2/2.9;position:relative;overflow:hidden;display:flex;flex-direction:column;padding:20px 18px 18px;transition:transform .25s}
+.book:hover .cover{transform:translateY(-4px)}
+.cover .au{font:400 13px/1.2 Outfit,sans-serif;opacity:.85;margin-bottom:auto}
+.cover b{font:600 26px/1.05 Outfit,sans-serif;letter-spacing:-.6px;overflow-wrap:break-word}
+.cover i{font:300 14px/1.3 Outfit,sans-serif;font-style:normal;margin:10px 0 auto;opacity:.9}
+.cover em{font:500 13px Outfit,sans-serif;font-style:normal;letter-spacing:-.3px}
+.book>span{display:block;color:var(--ink);font-weight:400;margin-top:10px;font-size:15px;line-height:1.3}
+.book small{color:var(--soft);font-size:13px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.col{display:block;text-decoration:none;border:1px solid var(--line);padding:22px 20px;transition:border-color .2s}
+.col:hover{border-color:var(--red)}
+.col h3{font-size:20px;margin-bottom:6px}
+.col p{margin:0;font-size:15px}
+</style>
+<div class="wrap">
+  <div class="frame">
+    <div class="slides" id="slides" tabindex="0" aria-label="Destaques">
+      <div class="slide" style="background:#4f7a3a">
+        <img src="https://otaviomorato.github.io/tremeditorial/logo.png" alt="Logotipo da Trem Editorial">
+        <div><small>Editora independente</small><h2>Trem Editorial</h2><h3>Ensaio, pesquisa e pensamento crítico</h3><p>“Trem”, em Minas, é palavra para quase tudo: coisa, ideia, assunto. Publicamos livros que ajudam a dar nome ao que está acontecendo.</p></div>
+        <span class="n">1</span>
+      </div>
+      <div class="slide" style="background:var(--red)">
+        <img src="https://otaviomorato.github.io/tremeditorial/logo.png" alt="">
+        <div><small>Coleção Acesso Aberto</small><h2>Ler sem pagar</h2><h3>Livros digitais gratuitos, edição impressa sob demanda</h3><p>Parte do catálogo sai em acesso aberto: o livro chega por e-mail, e quem quiser pode ter o volume impresso na estante.</p></div>
+        <span class="n">2</span>
+      </div>
+      <div class="slide" style="background:#1d1d1d">
+        <img src="https://otaviomorato.github.io/tremeditorial/logo.png" alt="">
+        <div><small>Chamada permanente</small><h2>Envie seu original</h2><h3>Ensaios, pesquisas e traduções</h3><p>Recebemos propostas de livros em humanidades, direito e estudos de tecnologia e sociedade.</p></div>
+        <span class="n">3</span>
+      </div>
+    </div>
+    <button class="arrow prev" id="prev" aria-label="Destaque anterior">‹</button>
+    <button class="arrow next" id="next" aria-label="Próximo destaque">›</button>
+    <div class="dots" id="dots"></div>
+  </div>
+
+  <div class="sec">
+    <h2 class="t">Últimos Lançamentos</h2>
+    <div class="books" id="home-books"></div>
+    <p class="note">Catálogo de brincadeira, até a entrada dos livros de verdade.</p>
+  </div>
+
+  <div class="sec">
+    <h2 class="t">Coleções</h2>
+    <div class="cols" id="home-cols"></div>
+  </div>
+</div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="page" hidden>
+<style>
+.text{max-width:680px;margin:0 auto;padding:46px 20px 20px}
+.text h1{font-size:clamp(30px,4vw,40px);text-align:center;margin-bottom:28px}
+.text h2{font-size:24px;margin-top:34px}
+.text b{font-weight:500;color:var(--ink)}
+</style>
+<div class="text">
+  <h1>Sobre</h1>
+  <p>“Trem”, em Minas, é palavra para quase tudo: coisa, ideia, assunto, aquilo que ainda não tem nome. A Trem Editorial nasce desse jeito de chamar as coisas: uma editora independente para livros que ajudam a dar nome ao que está acontecendo.</p>
+  <p>Publicamos ensaios, pesquisas e traduções nas humanidades, no direito e nos estudos sobre tecnologia e sociedade. Cada livro passa por avaliação editorial e por um cuidado gráfico que leva o leitor em conta: boa tipografia, bom papel, bom arquivo digital.</p>
+  <h2>Acesso aberto</h2>
+  <p>Parte do catálogo é publicada em acesso aberto. O livro digital chega gratuitamente por e-mail, e a edição impressa fica disponível para quem quiser tê-la na estante.</p>
+  <h2>Conselho editorial</h2>
+  <p>Os nomes do conselho editorial serão anunciados em breve. Todos os originais passam por pareceristas antes da publicação.</p>
+  <details class="pol">
+    <summary>Política editorial</summary>
+    <h3>Linha editorial</h3>
+    <p>Publicamos livros de ensaio e de pesquisa nas humanidades, no direito e nos estudos sobre tecnologia e sociedade, além de traduções e obras coletivas. Interessam textos rigorosos, escritos para serem lidos também fora do círculo de especialistas.</p>
+    <h3>Envio de originais</h3>
+    <p>Recebemos originais em fluxo contínuo, pela página <a href="#originais">Originais</a>. Respondemos a todos os envios. Não cobramos taxa de avaliação nem de publicação dos autores.</p>
+    <h3>Avaliação</h3>
+    <p>A editora faz uma primeira leitura para ver se o texto se encaixa na linha editorial. Os originais acadêmicos aprovados nessa etapa seguem para avaliação por pares, em sistema duplo-cego, com ao menos dois pareceristas externos de reconhecida competência na área. O conselho editorial decide com base nos pareceres e pode pedir ajustes antes de aprovar.</p>
+    <h3>Conselho editorial</h3>
+    <p>O conselho reúne pesquisadores de diferentes instituições, com maioria de membros externos à editora. Cabe a ele zelar pela linha editorial, aprovar publicações e indicar pareceristas.</p>
+    <h3>Ética e integridade</h3>
+    <p>Pedimos originalidade e indicação correta das fontes. Plágio, autoplágio não declarado e conflitos de interesse ocultos levam à recusa ou à retirada da obra. O uso de ferramentas de inteligência artificial na escrita deve ser declarado pelos autores.</p>
+    <h3>ISBN e depósito legal</h3>
+    <p>Cada título recebe ISBN e é enviado ao depósito legal da Biblioteca Nacional.</p>
+  </details>
+  <details class="pol">
+    <summary>Política autoral</summary>
+    <p>O contrato de edição define os direitos que a Trem Editorial poderá exercer, os formatos, o prazo e a remuneração, quando prevista. Os autores são creditados em todos os formatos publicados.</p>
+    <p>Os autores devem indicar as fontes e obter as autorizações necessárias para usar textos, imagens e outros materiais de terceiros. Nas obras em acesso aberto, a licença Creative Commons aplicável é indicada em cada publicação.</p>
+  </details>
+  <p class="note">Texto provisório, para revisão.</p>
+</div>
+<style>
+.pol{margin-top:34px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;padding:14px 0}
+.pol summary{cursor:pointer;font-size:20px;font-weight:500;color:var(--ink);list-style:none}
+.pol summary::-webkit-details-marker{display:none}
+.pol summary::after{content:" ▸";transition:.2s}
+.pol[open] summary::after{content:" ▾"}
+.pol h3{font-size:16px;font-weight:500;margin:22px 0 6px}
+.pol p{margin:0 0 10px}
+</style>
+</section>
+
+<!-- LIVROS -->
+<section id="lancamentos" class="page" hidden>
+<div class="wrap sec">
+  <h2 class="t">Lançamentos</h2>
+  <div class="books" id="all-books"></div>
+  <p class="note">Catálogo de brincadeira, até a entrada dos livros de verdade.</p>
+</div>
+</section>
+
+<!-- LOJA -->
+<section id="loja" class="page" hidden>
+<div class="text">
+  <h1>Loja</h1>
+  <p style="text-align:center">Os livros da Trem vão estar à venda nas principais livrarias e lojas on-line, e os de acesso aberto chegam de graça por e-mail. Os links de compra aparecem aqui junto com cada lançamento.</p>
+  <p class="note">Loja em montagem.</p>
+</div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="trem-novo" class="page" hidden>
+<style>
+.nl{text-align:center}
+.nl form{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.nl input{font:300 16px Outfit,sans-serif;padding:12px 16px;border:1px solid #cfcfcf;min-height:46px;width:min(100%,340px);border-radius:0}
+.nl button{font:500 15px Outfit,sans-serif;text-transform:uppercase;padding:12px 26px;border:0;background:var(--red);color:#fff;min-height:46px;cursor:pointer}
+.nl .msg{min-height:1.6em;margin-top:14px;color:var(--ink)}
+</style>
+<div class="text nl">
+  <h1>Trem novo</h1>
+  <p>Quando sai trem novo por aqui, a gente avisa. Lançamentos, livros em acesso aberto e notícias da editora, uma vez por mês, sem encher sua caixa de entrada.</p>
+  <form id="news-form">
+    <label for="email" style="position:absolute;left:-9999px">Seu e-mail</label>
+    <input id="email" type="email" required placeholder="seu e-mail" autocomplete="email">
+    <button type="submit">Assinar</button>
+  </form>
+  <p class="msg" id="news-msg" role="status"></p>
+</div>
+</section>
+
+<!-- ORIGINAIS -->
+<section id="originais" class="page" hidden>
+<style>
+.steps{list-style:none;padding:0;margin:26px 0;display:grid;gap:18px}
+.steps li{display:grid;grid-template-columns:46px 1fr;gap:16px;align-items:start}
+.steps span{font:200 40px/1 Outfit,sans-serif;color:var(--red)}
+</style>
+<div class="text">
+  <h1>Envie seu original</h1>
+  <p>Recebemos propostas de livros de ensaio, pesquisa acadêmica adaptada para livro e traduções nas áreas da nossa linha editorial.</p>
+  <ol class="steps">
+    <li><span>1</span><div><b>Prepare a proposta.</b> Título, resumo de até uma página, sumário, minibiografia e uma amostra de um ou dois capítulos.</div></li>
+    <li><span>2</span><div><b>Envie por e-mail.</b> Arquivos em PDF para <b>originais@tremeditorial.com.br</b>.</div></li>
+    <li><span>3</span><div><b>Avaliação.</b> A proposta passa pela equipe editorial e, se seguir adiante, por pareceristas. Respondemos a todas.</div></li>
+  </ol>
+  <p class="note">Endereço de e-mail e prazos a confirmar.</p>
+</div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="page" hidden>
+<div class="text" style="text-align:center">
+  <h1>Contato</h1>
+  <p>Imprensa, livrarias, parcerias e dúvidas<br><b>contato@tremeditorial.com.br</b></p>
+  <p>Instagram <a href="https://www.instagram.com/tremeditorial"><b>@tremeditorial</b></a></p>
+  <p class="note">Endereços a criar com o domínio.</p>
+</div>
+</section>
+
+</main>
+
+<style>
+footer{padding:70px 0 34px;text-align:center;font-size:13px;color:var(--text)}
+footer .icons{display:flex;justify-content:center;gap:6px;margin-bottom:10px}
+footer .icons a{width:44px;height:44px;display:grid;place-items:center;color:#3a3a3a}
+</style>
+<footer>
+  <div class="icons">
+    <a href="https://www.instagram.com/tremeditorial" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+    <a href="#contato" aria-label="E-mail"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+  </div>
+  Trem Editorial © Todos os direitos reservados. Belo Horizonte / Brasil. 2026
+</footer>
+
+<script>
+{
+  const books=[
+    {t:"Visualizou e não respondeu",s:"ensaios sobre a arte de sumir sem avisar",a:"Yasmine Avila",tag:"Paradeiro incerto",c:"#ffe900",ink:"#1d1d1d",band:"#ee2c2c",col:"Coleção Ensaios"},
+    {t:"Só mais uma coisa",s:"volume 1 de 47",a:"Thiago Lima",tag:"Ainda falando",c:"#8fd0c3",ink:"#b0122d",band:"#b0122d",col:"Coleção Ensaios"},
+    {t:"Isso tem agrotóxico?",s:"e outras perguntas feitas ao garçom",a:"Ghiulia Cabral",tag:"100% orgânico",c:"#4f7a3a",ink:"#fff",band:"#ffe900",col:"Coleção Ensaios"},
+    {t:"Seu celular está ouvindo esta conversa",s:"manual de pânico algorítmico para o almoço de domingo",a:"Otávio Morato",fs:22,tag:"Modo avião",c:"#e6a6cf",ink:"#1d1d1d",band:"#1d1d1d",col:"Coleção Tecnologia e Sociedade"}
+  ];
+  const cols=[
+    {n:"Ensaios",d:"Textos curtos e de leitura direta sobre questões do presente."},
+    {n:"Tecnologia e Sociedade",d:"Pesquisa sobre técnica, algoritmos, direito e democracia."},
+    {n:"Acesso Aberto",d:"Livros digitais gratuitos, com edição impressa sob demanda."},
+    {n:"Traduções",d:"Obras de referência ainda inéditas em português."}
+  ];
+  const card=b=>`<a class="book" href="#lancamentos"><div class="cover" style="background:${b.c};color:${b.ink}"><span class="au">${b.a}</span><b style="font-size:${b.fs||26}px">${b.t}</b><i>${b.s}</i><em>trem</em></div><span>${b.t}</span><small>${b.a}</small></a>`;
+  document.getElementById('home-books').innerHTML=books.map(card).join('');
+  document.getElementById('all-books').innerHTML=books.map(card).join('');
+  document.getElementById('home-cols').innerHTML=cols.map(c=>`<a class="col" href="#lancamentos"><h3>${c.n}</h3><p>${c.d}</p></a>`).join('');
+
+  const track=document.getElementById('slides');
+  const slides=[...track.children];
+  const dots=document.getElementById('dots');
+  dots.innerHTML=slides.map((_,i)=>`<button aria-label="Destaque ${i+1}"></button>`).join('');
+  const db=[...dots.children];
+  let cur=0;
+  const go=i=>{cur=(i+slides.length)%slides.length;track.scrollTo({left:slides[cur].offsetLeft-track.offsetLeft,behavior:'smooth'})};
+  const mark=()=>{cur=Math.round(track.scrollLeft/track.clientWidth);db.forEach((d,j)=>d.setAttribute('aria-current',j===cur))};
+  track.addEventListener('scroll',()=>requestAnimationFrame(mark));mark();
+  db.forEach((d,i)=>d.addEventListener('click',()=>go(i)));
+  document.getElementById('prev').addEventListener('click',()=>go(cur-1));
+  document.getElementById('next').addEventListener('click',()=>go(cur+1));
+  track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let timer=reduce?null:setInterval(()=>go(cur+1),6000);
+  track.parentElement.addEventListener('pointerenter',()=>{clearInterval(timer);timer=null});
+
+  const pages=[...document.querySelectorAll('.page')];
+  const links=[...document.querySelectorAll('nav a:not(.ig)')];
+  const show=()=>{
+    const id=(location.hash||'#inicio').slice(1);
+    const target=pages.find(p=>p.id===id)||pages[0];
+    pages.forEach(p=>p.hidden=p!==target);
+    links.forEach(a=>{if(a.getAttribute('href')==='#'+target.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+    window.scrollTo(0,0);
+  };
+  addEventListener('hashchange',show);show();
+
+  document.getElementById('news-form').addEventListener('submit',e=>{
+    e.preventDefault();
+    document.getElementById('news-msg').textContent='O aviso de trem novo ainda não está ativo. Escreva para contato@tremeditorial.com.br para entrar na lista.';
+  });
+}
+</script>
+</body>
 </html>
